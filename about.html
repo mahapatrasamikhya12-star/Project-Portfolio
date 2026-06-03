@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Samikhya — a frontend developer and UI/UX designer from India who builds accessible, human-centered digital products." />
+  <meta name="author" content="Samikhya" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#3b1f0e" />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:url" content="https://samikhya.dev/about.html" />
+  <meta property="og:title" content="About — Samikhya" />
+  <meta property="og:description" content="Frontend developer and UI/UX designer from India who builds accessible digital products." />
+
+  <link rel="canonical" href="https://samikhya.dev/about.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <title>About — Samikhya</title>
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner container">
+      <a href="index.html" class="logo" aria-label="Samikhya — Home">
+        <span class="logo-mark" aria-hidden="true">S.</span>
+        <span class="logo-text">Samikhya</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span class="hamburger" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link active" aria-current="page">About</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <!-- Page Hero -->
+    <section class="page-hero" aria-labelledby="about-hero-heading">
+      <div class="container">
+        <p class="page-eyebrow">About me</p>
+        <h1 id="about-hero-heading" class="page-title">
+          Developer by craft,<br /><em>designer by heart.</em>
+        </h1>
+      </div>
+    </section>
+
+    <!-- Bio Section -->
+    <section class="bio-section" aria-labelledby="bio-heading">
+      <div class="container bio-grid">
+        <div class="bio-visual" aria-hidden="true">
+          <div class="avatar-frame">
+            <div class="avatar-placeholder">
+              <span>S</span>
+            </div>
+          </div>
+          <div class="bio-decoration"></div>
+        </div>
+
+        <div class="bio-content">
+          <h2 id="bio-heading" class="visually-hidden">My story</h2>
+
+          <p class="bio-lead">
+            Hi! I'm Samikhya, a frontend developer and UI/UX designer
+            passionate about building products that are both beautiful and deeply accessible.
+          </p>
+          <p>
+            My work sits at the intersection of engineering and empathy — I believe that
+            great software isn't just functional, it's humane. I've built platforms ranging
+            from women's safety emergency systems to handcraft marketplaces, always with
+            accessibility and user dignity at the core.
+          </p>
+          <p>
+            When I'm not coding, you'll find me wire-wrapping semi-precious stones into
+            jewelry, or hunting for aqua chalcedony at local Indian gemstone markets.
+          </p>
+
+          <a href="contact.html" class="btn btn-primary" style="margin-top: 1.5rem; display: inline-flex;">
+            Work with me
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values -->
+    <section class="values-section" aria-labelledby="values-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-label">What drives me</p>
+          <h2 id="values-heading">My values</h2>
+        </header>
+
+        <ol class="values-list" role="list" aria-label="Core values">
+          <li class="value-item">
+            <span class="value-num" aria-hidden="true">01</span>
+            <div>
+              <h3 class="value-title">Accessibility First</h3>
+              <p>Every person deserves equal access to digital spaces. I design and build with WCAG standards from day one, not as an afterthought.</p>
+            </div>
+          </li>
+          <li class="value-item">
+            <span class="value-num" aria-hidden="true">02</span>
+            <div>
+              <h3 class="value-title">Purposeful Design</h3>
+              <p>Beauty must serve function. I craft interfaces where every visual decision supports the user's goal and reduces cognitive load.</p>
+            </div>
+          </li>
+          <li class="value-item">
+            <span class="value-num" aria-hidden="true">03</span>
+            <div>
+              <h3 class="value-title">Impact Over Output</h3>
+              <p>I measure success by the real-world difference a product makes — not lines of code or features shipped.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section class="stack-section" aria-labelledby="stack-heading">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-label">Tools & technologies</p>
+          <h2 id="stack-heading">My stack</h2>
+        </header>
+
+        <div class="stack-categories">
+          <div class="stack-group" role="group" aria-labelledby="stack-frontend">
+            <h3 id="stack-frontend" class="stack-group-title">Frontend</h3>
+            <ul role="list" class="stack-tags">
+              <li>React</li><li>Vite</li><li>HTML5</li>
+              <li>CSS3</li><li>JavaScript</li><li>TypeScript</li>
+            </ul>
+          </div>
+          <div class="stack-group" role="group" aria-labelledby="stack-design">
+            <h3 id="stack-design" class="stack-group-title">Design</h3>
+            <ul role="list" class="stack-tags">
+              <li>Figma</li><li>Wireframing</li><li>Design Systems</li>
+              <li>WCAG 2.1</li><li>ARIA</li>
+            </ul>
+          </div>
+          <div class="stack-group" role="group" aria-labelledby="stack-backend">
+            <h3 id="stack-backend" class="stack-group-title">Backend & Data</h3>
+            <ul role="list" class="stack-tags">
+              <li>Node.js</li><li>REST APIs</li><li>SQL</li>
+              <li>System Design</li><li>ER Modelling</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        <small>© <time datetime="2026">2026</time> Samikhya. Crafted with care &amp; semantic HTML.</small>
+      </p>
+      <nav aria-label="Footer navigation">
+        <ul role="list" class="footer-nav">
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="https://github.com/samikhya" target="_blank" rel="noopener noreferrer" aria-label="Samikhya on GitHub (opens in new tab)">GitHub</a></li>
+          <li><a href="https://linkedin.com/in/samikhya" target="_blank" rel="noopener noreferrer" aria-label="Samikhya on LinkedIn (opens in new tab)">LinkedIn</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

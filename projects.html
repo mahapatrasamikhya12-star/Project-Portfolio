@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Projects by Samikhya — frontend developer and designer. Explore Rakshasetu (women's safety platform), Craftify (handcraft e-commerce), and more." />
+  <meta name="author" content="Samikhya" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#3b1f0e" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://samikhya.dev/projects.html" />
+  <meta property="og:title" content="Projects — Samikhya" />
+  <meta property="og:description" content="Explore Rakshasetu, Craftify, and other projects by Samikhya." />
+
+  <link rel="canonical" href="https://samikhya.dev/projects.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <title>Projects — Samikhya</title>
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner container">
+      <a href="index.html" class="logo" aria-label="Samikhya — Home">
+        <span class="logo-mark" aria-hidden="true">S.</span>
+        <span class="logo-text">Samikhya</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span class="hamburger" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link active" aria-current="page">Projects</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <section class="page-hero" aria-labelledby="projects-hero-heading">
+      <div class="container">
+        <p class="page-eyebrow">My work</p>
+        <h1 id="projects-hero-heading" class="page-title">
+          Projects that<br /><em>make a difference.</em>
+        </h1>
+      </div>
+    </section>
+
+    <!-- Filter Bar -->
+    <section class="filter-bar" aria-labelledby="filter-label">
+      <div class="container">
+        <p id="filter-label" class="visually-hidden">Filter projects by category</p>
+        <div class="filter-group" role="group" aria-labelledby="filter-label">
+          <button class="filter-btn active" aria-pressed="true" data-filter="all">All</button>
+          <button class="filter-btn" aria-pressed="false" data-filter="web">Web</button>
+          <button class="filter-btn" aria-pressed="false" data-filter="mobile">Mobile</button>
+          <button class="filter-btn" aria-pressed="false" data-filter="design">Design</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section class="projects-section" aria-labelledby="projects-list-heading">
+      <div class="container">
+        <h2 id="projects-list-heading" class="visually-hidden">All projects</h2>
+
+        <ol class="projects-full-list" role="list" aria-label="All projects">
+
+          <!-- Project: Rakshasetu -->
+          <li id="rakshasetu" class="project-full-card" data-category="web" aria-labelledby="proj-detail-rakshasetu">
+            <article>
+              <header class="proj-card-header">
+                <div class="proj-num-wrap">
+                  <span class="project-number" aria-hidden="true">01</span>
+                  <div class="proj-tags">
+                    <span class="tag">React</span>
+                    <span class="tag">Vite</span>
+                    <span class="tag">Women's Safety</span>
+                    <span class="tag">WCAG AA</span>
+                  </div>
+                </div>
+                <h2 id="proj-detail-rakshasetu" class="proj-detail-title">Rakshasetu</h2>
+                <p class="proj-tagline">Women's safety &amp; emergency helpline platform for India</p>
+              </header>
+
+              <div class="proj-card-body">
+                <div class="proj-visual" aria-hidden="true">
+                  <div class="proj-mockup rakshasetu-theme">
+                    <div class="mockup-bar"></div>
+                    <div class="mockup-content">
+                      <div class="mockup-line w-60"></div>
+                      <div class="mockup-line w-40"></div>
+                      <div class="mockup-btn"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="proj-details">
+                  <p>
+                    Rakshasetu is a real-time women's safety platform designed for the Indian context.
+                    Built with React and Vite, it provides SOS emergency alerts, safe-route heatmaps,
+                    emergency contact management, and community safety reporting.
+                  </p>
+
+                  <h3 class="proj-section-title">Key highlights</h3>
+                  <ul role="list" class="proj-highlights">
+                    <li>Full WCAG 2.1 AA accessibility compliance</li>
+                    <li>Warm coffee-brown design system replacing legacy dark-purple UI</li>
+                    <li>SOS alert system with one-tap activation</li>
+                    <li>Interactive safe-route heatmap</li>
+                    <li>Restyled pages: WomenSafety, SOS, EmergencyContact, Heatmap, About, SafeMap</li>
+                  </ul>
+
+                  <h3 class="proj-section-title">Tech stack</h3>
+                  <ul role="list" class="stack-tags" style="margin-top: 0.5rem;">
+                    <li>React</li><li>Vite</li><li>CSS Modules</li><li>Leaflet.js</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+          </li>
+
+          <!-- Project: Craftify -->
+          <li id="craftify" class="project-full-card" data-category="mobile" aria-labelledby="proj-detail-craftify">
+            <article>
+              <header class="proj-card-header">
+                <div class="proj-num-wrap">
+                  <span class="project-number" aria-hidden="true">02</span>
+                  <div class="proj-tags">
+                    <span class="tag">Mobile</span>
+                    <span class="tag">E-Commerce</span>
+                    <span class="tag">System Design</span>
+                  </div>
+                </div>
+                <h2 id="proj-detail-craftify" class="proj-detail-title">Craftify</h2>
+                <p class="proj-tagline">Handcraft e-commerce mobile application</p>
+              </header>
+
+              <div class="proj-card-body">
+                <div class="proj-visual" aria-hidden="true">
+                  <div class="proj-mockup craftify-theme">
+                    <div class="mockup-bar"></div>
+                    <div class="mockup-content">
+                      <div class="mockup-line w-80"></div>
+                      <div class="mockup-line w-50"></div>
+                      <div class="mockup-btn"></div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="proj-details">
+                  <p>
+                    Craftify connects Indian artisans with buyers who value handmade goods.
+                    The platform covers the full commerce lifecycle — product discovery, custom orders,
+                    real-time messaging, payments, and review systems.
+                  </p>
+
+                  <h3 class="proj-section-title">Key highlights</h3>
+                  <ul role="list" class="proj-highlights">
+                    <li>17-entity ER diagram covering users, artisans, products, orders &amp; payments</li>
+                    <li>Sequence diagrams for authentication, browse/purchase, custom orders &amp; reviews</li>
+                    <li>Custom order negotiation flow</li>
+                    <li>Artisan profile and portfolio system</li>
+                    <li>Integrated payment gateway design</li>
+                  </ul>
+
+                  <h3 class="proj-section-title">Tech stack</h3>
+                  <ul role="list" class="stack-tags" style="margin-top: 0.5rem;">
+                    <li>React Native</li><li>Node.js</li><li>PostgreSQL</li><li>REST API</li>
+                  </ul>
+                </div>
+              </div>
+            </article>
+          </li>
+
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        <small>© <time datetime="2026">2026</time> Samikhya. Crafted with care &amp; semantic HTML.</small>
+      </p>
+      <nav aria-label="Footer navigation">
+        <ul role="list" class="footer-nav">
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="https://github.com/samikhya" target="_blank" rel="noopener noreferrer" aria-label="Samikhya on GitHub (opens in new tab)">GitHub</a></li>
+          <li><a href="https://linkedin.com/in/samikhya" target="_blank" rel="noopener noreferrer" aria-label="Samikhya on LinkedIn (opens in new tab)">LinkedIn</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

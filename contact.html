@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Samikhya — frontend developer and UI/UX designer. Reach out for freelance work, collaborations, or just to say hello." />
+  <meta name="author" content="Samikhya" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#3b1f0e" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://samikhya.dev/contact.html" />
+  <meta property="og:title" content="Contact — Samikhya" />
+  <meta property="og:description" content="Reach out for freelance work, collaborations, or just to say hello." />
+
+  <link rel="canonical" href="https://samikhya.dev/contact.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <title>Contact — Samikhya</title>
+</head>
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner container">
+      <a href="index.html" class="logo" aria-label="Samikhya — Home">
+        <span class="logo-mark" aria-hidden="true">S.</span>
+        <span class="logo-text">Samikhya</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation menu">
+        <span class="hamburger" aria-hidden="true"><span></span><span></span><span></span></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="contact.html" class="nav-link active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <section class="page-hero" aria-labelledby="contact-hero-heading">
+      <div class="container">
+        <p class="page-eyebrow">Get in touch</p>
+        <h1 id="contact-hero-heading" class="page-title">
+          Let's build<br /><em>something together.</em>
+        </h1>
+      </div>
+    </section>
+
+    <section class="contact-section" aria-labelledby="contact-form-heading">
+      <div class="container contact-grid">
+
+        <!-- Contact Info -->
+        <aside class="contact-info" aria-label="Contact information">
+          <h2 id="contact-info-heading" class="contact-info-title">Say hello</h2>
+          <p>I'm currently available for freelance projects and full-time roles. Response time is usually within 24–48 hours.</p>
+
+          <ul role="list" class="contact-details" aria-label="Ways to reach me">
+            <li class="contact-detail-item">
+              <span class="contact-detail-label">Email</span>
+              <a href="mailto:hello@samikhya.dev" class="contact-detail-value">
+                hello@samikhya.dev
+              </a>
+            </li>
+            <li class="contact-detail-item">
+              <span class="contact-detail-label">GitHub</span>
+              <a href="https://github.com/samikhya" target="_blank" rel="noopener noreferrer"
+                 aria-label="GitHub profile (opens in new tab)" class="contact-detail-value">
+                github.com/samikhya
+              </a>
+            </li>
+            <li class="contact-detail-item">
+              <span class="contact-detail-label">LinkedIn</span>
+              <a href="https://linkedin.com/in/samikhya" target="_blank" rel="noopener noreferrer"
+                 aria-label="LinkedIn profile (opens in new tab)" class="contact-detail-value">
+                linkedin.com/in/samikhya
+              </a>
+            </li>
+            <li class="contact-detail-item">
+              <span class="contact-detail-label">Based in</span>
+              <span class="contact-detail-value">India 🇮🇳</span>
+            </li>
+          </ul>
+        </aside>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap">
+          <h2 id="contact-form-heading" class="visually-hidden">Send me a message</h2>
+
+          <!-- Live region for form status announcements -->
+          <div
+            id="form-status"
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+            class="form-status visually-hidden"
+          ></div>
+
+          <!-- Error summary (shown only on submit if errors exist) -->
+          <div
+            id="error-summary"
+            role="alert"
+            aria-labelledby="error-summary-title"
+            class="error-summary visually-hidden"
+            tabindex="-1"
+          >
+            <h3 id="error-summary-title">Please fix the following errors:</h3>
+            <ul id="error-list" role="list"></ul>
+          </div>
+
+          <form
+            id="contact-form"
+            class="contact-form"
+            novalidate
+            aria-label="Contact form"
+          >
+            <!-- Name -->
+            <div class="form-group" id="group-name">
+              <label for="name" class="form-label">
+                Full name
+                <span class="required-indicator" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="form-input"
+                autocomplete="name"
+                required
+                aria-required="true"
+                aria-describedby="name-error"
+                placeholder="e.g. Priya Sharma"
+              />
+              <span id="name-error" class="field-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <!-- Email -->
+            <div class="form-group" id="group-email">
+              <label for="email" class="form-label">
+                Email address
+                <span class="required-indicator" aria-hidden="true">*</span>
+              </label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="form-input"
+                autocomplete="email"
+                required
+                aria-required="true"
+                aria-describedby="email-hint email-error"
+                placeholder="e.g. priya@example.com"
+              />
+              <span id="email-hint" class="field-hint">I'll only use this to reply to you.</span>
+              <span id="email-error" class="field-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <!-- Subject -->
+            <div class="form-group" id="group-subject">
+              <label for="subject" class="form-label">
+                Subject
+                <span class="required-indicator" aria-hidden="true">*</span>
+              </label>
+              <select
+                id="subject"
+                name="subject"
+                class="form-select"
+                required
+                aria-required="true"
+                aria-describedby="subject-error"
+              >
+                <option value="" disabled selected>Select a topic</option>
+                <option value="freelance">Freelance project</option>
+                <option value="fulltime">Full-time opportunity</option>
+                <option value="collaboration">Collaboration</option>
+                <option value="other">Something else</option>
+              </select>
+              <span id="subject-error" class="field-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <!-- Message -->
+            <div class="form-group" id="group-message">
+              <label for="message" class="form-label">
+                Message
+                <span class="required-indicator" aria-hidden="true">*</span>
+              </label>
+              <textarea
+                id="message"
+                name="message"
+                class="form-textarea"
+                rows="6"
+                required
+                aria-required="true"
+                aria-describedby="message-hint message-error"
+                placeholder="Tell me about your project, timeline, and budget…"
+                minlength="20"
+              ></textarea>
+              <span id="message-hint" class="field-hint">
+                Minimum 20 characters. The more detail, the better I can help!
+              </span>
+              <span id="message-error" class="field-error" role="alert" aria-live="polite"></span>
+            </div>
+
+            <!-- Required fields note -->
+            <p class="required-note">
+              <span aria-hidden="true">*</span> Required fields
+            </p>
+
+            <!-- Submit -->
+            <div class="form-actions">
+              <button
+                type="submit"
+                id="submit-btn"
+                class="btn btn-primary btn-submit"
+                aria-describedby="submit-info"
+              >
+                <span class="btn-text">Send message</span>
+                <span class="btn-loading" aria-hidden="true" hidden>Sending…</span>
+              </button>
+              <span id="submit-info" class="visually-hidden">
+                Submitting this form will send your message directly to Samikhya.
+              </span>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        <small>© <time datetime="2026">2026</time> Samikhya. Crafted with care &amp; semantic HTML.</small>
+      </p>
+      <nav aria-label="Footer navigation">
+        <ul role="list" class="footer-nav">
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="https://github.com/samikhya" target="_blank" rel="noopener noreferrer" aria-label="Samikhya on GitHub (opens in new tab)">GitHub</a></li>
+          <li><a href="https://linkedin.com/in/samikhya" target="_blank" rel="noopener noreferrer" aria-label="Samikhya on LinkedIn (opens in new tab)">LinkedIn</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
